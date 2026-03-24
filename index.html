@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Design - WOW</title>
+    
+    <!-- External Dependencies -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/markdown-it-texmath/css/texmath.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Local Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="sidebar">
+        <div class="logo-container">
+            <img src="logo.svg" alt="WOW Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="logo-text">WOW</span>
+        </div>
+
+        <div class="nav-title">Navigation</div>
+        <ul class="nav-list">
+            <li class="nav-item">
+                <div class="nav-item-header">
+                    <a href="#section-1" class="nav-link">1. What is System Design?</a>
+                    <button class="collapse-btn open" onclick="toggleSub(this)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+                <ul class="sub-nav-list open">
+                    <li class="nav-item">
+                        <a href="#section-1-1" class="nav-link sub-item">1.1 Steps for System Design</a>
+                    </li>
+                </ul>
+            </li>
+
+            <li class="nav-item">
+                <div class="nav-item-header">
+                    <a href="#section-2" class="nav-link">2. Cryptography</a>
+                    <button class="collapse-btn open" onclick="toggleSub(this)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+                <ul class="sub-nav-list open">
+                    <li class="nav-item">
+                        <a href="#section-2-1" class="nav-link sub-item">2.1 What is this cryptography?</a>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-item-header">
+                            <a href="#section-2-2" class="nav-link sub-item">2.2 Technical Details</a>
+                            <button class="collapse-btn open" onclick="toggleSub(this)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="9 18 15 12 9 6"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+                        <ul class="sub-nav-list open">
+                            <li class="nav-item">
+                                <a href="#section-2-2-1" class="nav-link sub-sub-item">2.2.1 Encryption</a>
+                            </li>
+                            <li class="nav-item">
+                                <div class="nav-item-header">
+                                    <a href="#section-2-2-2" class="nav-link sub-sub-item">2.2.2 Hashing</a>
+                                    <button class="collapse-btn open" onclick="toggleSub(this)">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <polyline points="9 18 15 12 9 6"></polyline>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <ul class="sub-nav-list open">
+                                    <li class="nav-item">
+                                        <a href="#section-2-2-2-1" class="nav-link sub-sub-item" style="padding-left: 48px;">2.2.2.1 Fast Hashing</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="#section-2-2-2-2" class="nav-link sub-sub-item" style="padding-left: 48px;">2.2.2.2 Slow Hashing</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-item-header">
+                            <a href="#section-2-3" class="nav-link sub-item">2.3 Implementation</a>
+                            <button class="collapse-btn open" onclick="toggleSub(this)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="9 18 15 12 9 6"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+                        <ul class="sub-nav-list open">
+                            <li class="nav-item">
+                                <div class="nav-item-header">
+                                    <a href="#section-2-3-1" class="nav-link sub-sub-item">2.3.1 Basic System</a>
+                                    <button class="collapse-btn open" onclick="toggleSub(this)">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <polyline points="9 18 15 12 9 6"></polyline>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <ul class="sub-nav-list open">
+                                    <li class="nav-item">
+                                        <a href="#section-2-3-1-1" class="nav-link sub-sub-item" style="padding-left: 20px;">2.3.1.1 Client Side Validation</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="#section-2-3-1-2" class="nav-link sub-sub-item" style="padding-left: 20px;">2.3.1.2 Content Encryption</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="#section-2-3-1-3" class="nav-link sub-sub-item" style="padding-left: 20px;">2.3.1.3 Payload Delivery</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="#section-2-3-1-4" class="nav-link sub-sub-item" style="padding-left: 20px;">2.3.1.4 Backend Handling</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="#section-2-3-1-5" class="nav-link sub-sub-item" style="padding-left: 20px;">2.3.1.5 Payload Fetching</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="#section-2-3-1-6" class="nav-link sub-sub-item" style="padding-left: 20px;">2.3.1.6 Accessing Content</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <div class="nav-item-header">
+                                    <a href="#section-2-3-2" class="nav-link sub-sub-item">2.3.2 Add-ons</a>
+                                    <button class="collapse-btn open" onclick="toggleSub(this)">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <polyline points="9 18 15 12 9 6"></polyline>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <ul class="sub-nav-list open">
+                                    <li class="nav-item">
+                                        <a href="#section-2-3-2-1" class="nav-link sub-sub-item" style="padding-left: 20px;">2.3.2.1 Authentication</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="#section-2-3-2-2" class="nav-link sub-sub-item" style="padding-left: 20px;">2.3.2.2 Encryption</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="#section-2-3-2-3" class="nav-link sub-sub-item" style="padding-left: 20px;">2.3.2.3 Payload Delivery</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="sidebar-resize-handle" id="sidebarResizeHandle"></div>
+
+    <main class="main-content">
+        <div class="content-container" id="content">
+            <!-- Content will be injected from external JS parts -->
+        </div>
+    </main>
+
+    <!-- Core Scripts -->
+    <script src="script.js"></script>
+    
+    <!-- Content Parts (Injected sequentially) -->
+    <script src="content-part1.js"></script>
+    <script src="content-part2.js"></script>
+
+    <!-- Handle initial hash navigation if coming from a direct link -->
+    <script>
+        window.onload = () => {
+            if (window.location.hash) {
+                const target = document.querySelector(window.location.hash);
+                if (target) {
+                    target.scrollIntoView();
+                }
+            }
+        };
+    </script>
+</body>
+
+</html>

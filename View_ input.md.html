@@ -1,0 +1,479 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View: input.md</title>
+    <!-- Include KaTeX CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/markdown-it-texmath/css/texmath.min.css">
+    <style>
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+        }
+
+        body {
+            font-family: sans-serif;
+            padding: 40px;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: auto;
+            color: #1a202c;
+            background: #f7fafc;
+            display: flex;
+            flex-direction: column;
+            transition: background 0.3s;
+        }
+
+        body.dragover {
+            background: #ebf8ff;
+            border: 4px dashed #4299e1;
+            padding: 36px;
+        }
+
+        .content {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            flex: 1;
+        }
+
+        pre {
+            background: #edf2f7;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+
+        code {
+            background: #edf2f7;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+
+        #drop-hint {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #4a5568;
+            pointer-events: none;
+            text-align: center;
+        }
+
+        #drop-hint h2 {
+            margin: 0;
+            font-size: 2rem;
+        }
+    </style>
+<style>:is([id*='google_ads_iframe'],[id*='taboola-'],.taboolaHeight,.taboola-placeholder,#top-ad,#credential_picker_container,#credentials-picker-container,#credential_picker_iframe,[id*='google-one-tap-iframe'],#google-one-tap-popup-container,.google-one-tap__module,.google-one-tap-modal-div,#amp_floatingAdDiv,#ez-content-blocker-container) {display:none!important;min-height:0!important;height:0!important;}</style></head>
+
+<body class="">
+    <div id="drop-hint" style="display: none;">
+        <h2>Drag and Drop input.md here</h2>
+        <p>Works without a local server</p>
+    </div>
+    <div id="content" class="content" style="display: block;"><h1>System Design in Programming</h1>
+<p>Welcome to System Design in Programming at WOW!! Here's how we do it. Using buzzwords adding paywalls is very common with such content. It is getting harder day-by-day to get authentic, real, valuable content.</p>
+<p><strong>Let's get this shit started...</strong></p>
+<hr>
+<h2>1. What is System Design?</h2>
+<ul>
+<li>Apart from all the complex definition crap; It's just designing systems just as in the name. A system is a place where interactions between stuff happens. So, Designing a system is just, making an environment where things interact in the best way possible.</li>
+<li>Programming is a nice example of a system:
+<ul>
+<li><strong>Database</strong>: Stores all data, sorts it, and makes it easy to access.</li>
+<li><strong>Backend</strong>: Handles all heavy logic, serves data from the database to the user.</li>
+<li><strong>Functions</strong>: Break the large task into smaller tasks, especially helping to reuse it on multiple places.</li>
+<li><strong>Classes</strong>: Used to sort similar functions together, and create "objects" in memory with unique traits.</li>
+<li><strong>Frontend</strong>: Uses the backend and APIs, to show information in an appealing way to the user.</li>
+<li><strong>API</strong>: A simple way to access functionality from a backend whether designed by you or someone else.</li>
+</ul>
+</li>
+</ul>
+<h3>1.1 Steps for System Design</h3>
+<ul>
+<li>Get an idea for a system. It can be on anything you hate. For example, companies stealing and selling your data, so you make your own app which does the same but privately. Don't go into forking programs as a beginner.</li>
+<li>Get a pen, paper, and a screen in front of you. Now, do research on what you want to do, and how are you going to implement it.</li>
+<li>Draw as many drafts of a system. Not doing this step, is the <strong>biggest mistake</strong>, and to refactor the code, will be necessary and impossible at the same time. Changing a function breaks another and you are stuck in a hell of code.</li>
+<li>Start coding and make it good, readable, extensible. No need for optimisation at first when you are starting from scratch. The thing is you can <em>edit a function and optimise it, but making a new function that does completely different thing is not possible unless you dedicate a ton of resources</em>.</li>
+</ul>
+<hr>
+<h2>2.Cryptography</h2>
+<h3>2.1 What is this <em>cryptography</em> thing?</h3>
+<ul>
+<li>It's just a mathematical way to secure, verify content with <strong>extremely high levels</strong> of entropy (randomness).</li>
+<li>Modern Cryptography uses usually 192 bits or higher encryption, making it absurdly secure.</li>
+<li>Encryption = Making it into secret code. Decryption:</li>
+<li>What do the <em>bits</em> mean? Well, in computer science, we use binary which is base 2. ON or OFF, 1 or 0, True or False. You have 2 choices in a bit, so if you want to find all unique combinations of a 256 digit binary number, you would have <eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mrow></mrow><mi mathvariant="normal">.</mi><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">2\times{2}\times{2}\times{2}\times{}..</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord">2</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord">2</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord">2</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.1056em;"></span><span class="mord"></span><span class="mord">..</span></span></span></span></eq>. Which will get the number <eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>256</mn></msup></mrow><annotation encoding="application/x-tex">2^{256}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">256</span></span></span></span></span></span></span></span></span></span></span></span></eq> or roughly <eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.1579</mn><mo>×</mo><mrow><mn>1</mn><msup><mn>0</mn><mn>77</mn></msup></mrow></mrow><annotation encoding="application/x-tex">1.1579\times{10^{77}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">1.1579</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">77</span></span></span></span></span></span></span></span></span></span></span></span></span></eq> which is a number so giant that if you wanted to predict a number from 0, it would take <strong>10 trillion supercomputers each doing 10 trillion number checks per second running for roughly <eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.7</mn><mo>×</mo><mn>1</mn><msup><mn>0</mn><mn>43</mn></msup></mrow><annotation encoding="application/x-tex">3.7 \times 10^{43}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">3.7</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">43</span></span></span></span></span></span></span></span></span></span></span></span></eq> years, which is <eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.7</mn><mo>×</mo><mrow><mn>1</mn><msup><mn>0</mn><mn>33</mn></msup></mrow></mrow><annotation encoding="application/x-tex">2.7\times{10^{33}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2.7</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">33</span></span></span></span></span></span></span></span></span></span></span></span></span></eq> times longer than the age of the universe.</strong> Just to find the number.</li>
+<li>You don't need to go down into the rabbit hole to learn how this stuff works. Just use it. It is not worth any time to learn this, unless you are going really going to benefit from it.</li>
+</ul>
+<h3>2.2 Technical Details</h3>
+<ul>
+<li>
+<p>There are 2 types of cryptography you are ever going to need in your life. Encryption and Hashing.</p>
+</li>
+<li>
+<p><strong>2.2.1 Encryption</strong>: Reversible. Basically adding a lock to data using a key, which turns it into random garble, and can only be unlocked by the same or another key.</p>
+<ul>
+<li>
+<p>Encryption: Making normal plaintext into complex code.</p>
+<ul>
+<li><eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>i</mi><mi>p</mi><mi>h</mi><mi>e</mi><mi>r</mi><mi>t</mi><mi>e</mi><mi>x</mi><mi>t</mi><mo>=</mo><mtext>Encrypt</mtext><mo stretchy="false">(</mo><mi>C</mi><mi>o</mi><mi>n</mi><mi>t</mi><mi>e</mi><mi>n</mi><mi>t</mi><mo separator="true">,</mo><mi>K</mi><mi>e</mi><msub><mi>y</mi><mtext>encryption</mtext></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">Ciphertext = \text{Encrypt}(Content, Key_{\text{encryption}})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mord mathnormal">i</span><span class="mord mathnormal">p</span><span class="mord mathnormal">h</span><span class="mord mathnormal" style="margin-right:0.02778em;">er</span><span class="mord mathnormal">t</span><span class="mord mathnormal">e</span><span class="mord mathnormal">x</span><span class="mord mathnormal">t</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.0361em;vertical-align:-0.2861em;"></span><span class="mord text"><span class="mord">Encrypt</span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mord mathnormal">o</span><span class="mord mathnormal">n</span><span class="mord mathnormal">t</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span><span class="mord mathnormal">t</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">Ke</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3175em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">encryption</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></eq></li>
+</ul>
+</li>
+<li>
+<p>Decryption: Decoding the complex shit into it's original stuff.</p>
+<ul>
+<li><eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>o</mi><mi>n</mi><mi>t</mi><mi>e</mi><mi>n</mi><mi>t</mi><mo>=</mo><mtext>Decrypt</mtext><mo stretchy="false">(</mo><mi>C</mi><mi>i</mi><mi>p</mi><mi>h</mi><mi>e</mi><mi>r</mi><mi>t</mi><mi>e</mi><mi>x</mi><mi>t</mi><mo separator="true">,</mo><mi>K</mi><mi>e</mi><msub><mi>y</mi><mtext>decryption</mtext></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">Content= \text{Decrypt}(Ciphertext, Key_\text{decryption})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mord mathnormal">o</span><span class="mord mathnormal">n</span><span class="mord mathnormal">t</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span><span class="mord mathnormal">t</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.0361em;vertical-align:-0.2861em;"></span><span class="mord text"><span class="mord">Decrypt</span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mord mathnormal">i</span><span class="mord mathnormal">p</span><span class="mord mathnormal">h</span><span class="mord mathnormal" style="margin-right:0.02778em;">er</span><span class="mord mathnormal">t</span><span class="mord mathnormal">e</span><span class="mord mathnormal">x</span><span class="mord mathnormal">t</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">Ke</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord text mtight"><span class="mord mtight">decryption</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></eq></li>
+</ul>
+</li>
+<li>
+<p><strong>2.2.1.1 Symmetric Encryption</strong></p>
+<ul>
+<li>The encryption key is same as decryption key Just common sense.</li>
+<li>Most popular algorithm is AES256-GCM. It is 256 bit encryption, with a <em>128bit GCM tag</em>. A GCM tag allows for the algorithm to verify whether decryption was successful. It is very fast and can allow multiple encryptions and decryptions per second.</li>
+</ul>
+</li>
+<li>
+<p><strong>2.2.1.2 Asymmetric Encryption</strong></p>
+</li>
+<li>
+<p>The encryption key is not the same as decryption key. This uses <em>very large prime numbers using RSA.</em></p>
+</li>
+<li>
+<p>The encryption key and decryption key are mathemtically related. But it is near impossible to derive the other key from a single key due to properties of large prime numbers.</p>
+</li>
+<li>
+<p>Encryption Key has enough information to encrypt the data but not enough to decrypt it. That's why encryption key is known as <strong>public key</strong>, and decryption key is known as <strong>private key</strong>. You can skip the maths if you want to.</p>
+</li>
+<li>
+<p><eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>Get&nbsp;2&nbsp;VERY&nbsp;Large&nbsp;Prime&nbsp;Numbers&nbsp;named&nbsp;’p’&nbsp;and&nbsp;’q’</mtext></mrow><annotation encoding="application/x-tex">\text{Get 2 VERY Large Prime Numbers named 'p' and 'q'}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">Get&nbsp;2&nbsp;VERY&nbsp;Large&nbsp;Prime&nbsp;Numbers&nbsp;named&nbsp;’p’&nbsp;and&nbsp;’q’</span></span></span></span></span></eq></p>
+</li>
+<li>
+<p>'n' is usually 2048 bits, and almost impossible to crack.</p>
+</li>
+<li>
+<p><eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mi>p</mi><mo>×</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">n = p \times{q}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">q</span></span></span></span></span></eq></p>
+</li>
+<li>
+<p>'e' is the public exponent. It can be any number but usually 65537.</p>
+</li>
+<li>
+<p><eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>cipher</mtext><mo>=</mo><msup><mtext>content</mtext><mi>e</mi></msup><mtext>&nbsp;</mtext><mo stretchy="false">(</mo><mtext> </mtext><mo lspace="0.22em" rspace="0.22em"><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow></mo><mtext> </mtext><mrow><mtext>&nbsp;</mtext><mi>n</mi></mrow><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\text{cipher} = \text{content}^{e} \ (\bmod{\ n})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">cipher</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord text"><span class="mord">content</span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6694em;"><span style="top:-3.068em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">e</span></span></span></span></span></span></span></span></span><span class="mspace">&nbsp;</span><span class="mopen">(</span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mord"><span class="mord"><span class="mord mathrm">mod</span></span></span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mord"><span class="mspace">&nbsp;</span><span class="mord mathnormal">n</span></span><span class="mclose">)</span></span></span></span></eq></p>
+</li>
+<li>
+<p><eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext>key</mtext><mtext>public</mtext></msub><mo>=</mo><mo stretchy="false">(</mo><mi>n</mi><mo separator="true">,</mo><mi>e</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\text{key}_\text{public} = (n,e)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0747em;vertical-align:-0.3802em;"></span><span class="mord"><span class="mord text"><span class="mord">key</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.242em;"><span style="top:-2.4559em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord text mtight"><span class="mord mtight">public</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3802em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">e</span><span class="mclose">)</span></span></span></span></eq></p>
+</li>
+<li>
+<p>Let's find the private exponent'd'.</p>
+</li>
+<li>
+<p><eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mi>p</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mi>q</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\theta(n) = (p-1)(q-1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">θ</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mclose">)</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.03588em;">q</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mclose">)</span></span></span></span></eq></p>
+</li>
+<li>
+<p><eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>×</mo><mi>d</mi><mtext>&nbsp;</mtext><mo stretchy="false">(</mo><mtext> </mtext><mo lspace="0.22em" rspace="0.22em"><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow></mo><mtext> </mtext><mrow><mtext>&nbsp;</mtext><mi>θ</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">e \times{d} \ (\bmod{\ \theta(n)})= 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">e</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">d</span></span><span class="mspace">&nbsp;</span><span class="mopen">(</span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mord"><span class="mord"><span class="mord mathrm">mod</span></span></span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mord"><span class="mspace">&nbsp;</span><span class="mord mathnormal" style="margin-right:0.02778em;">θ</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></eq></p>
+</li>
+<li>
+<p><eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext>key</mtext><mtext>private</mtext></msub><mo>=</mo><mo stretchy="false">(</mo><mi>n</mi><mo separator="true">,</mo><mi>d</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\text{key}_\text{private} =(n,d)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0747em;vertical-align:-0.3802em;"></span><span class="mord"><span class="mord text"><span class="mord">key</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2234em;"><span style="top:-2.4559em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord text mtight"><span class="mord mtight">private</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3802em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mclose">)</span></span></span></span></eq></p>
+</li>
+<li>
+<p>To decrypt the ciphertext into content again.</p>
+</li>
+<li>
+<p><eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>content</mtext><mo>=</mo><msup><mtext>ciphertext</mtext><mi>d</mi></msup><mtext>&nbsp;</mtext><mo stretchy="false">(</mo><mtext> </mtext><mo lspace="0.22em" rspace="0.22em"><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow></mo><mtext> </mtext><mrow><mtext>&nbsp;</mtext><mi>n</mi></mrow><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\text{content}=\text{ciphertext}^{d} \ (\bmod{ \ n})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord text"><span class="mord">content</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1834em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord text"><span class="mord">ciphertext</span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9334em;"><span style="top:-3.1473em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">d</span></span></span></span></span></span></span></span></span><span class="mspace">&nbsp;</span><span class="mopen">(</span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mord"><span class="mord"><span class="mord mathrm">mod</span></span></span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mord"><span class="mspace">&nbsp;</span><span class="mord mathnormal">n</span></span><span class="mclose">)</span></span></span></span></eq></p>
+</li>
+<li>
+<p>There is another algorithm, with <strong>elliptic problems</strong> which is used in modern asymmetric shit. Most popular algorithm is Ed25519. This stuff is very slow but secure at the same time.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>2.2.2 Hashing</strong>: Unreversible. Used to verify if a file has been modified. Doesn't prevent the file to be modified, but tells whether it is authentic or not.</p>
+<ul>
+<li><eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>code</mtext><mo>=</mo><mtext>hash</mtext><mo stretchy="false">(</mo><mtext>content</mtext><mo separator="true">,</mo><mtext>key</mtext><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\text{code} = \text{hash}(\text{content}, \text{key})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord text"><span class="mord">code</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">hash</span></span><span class="mopen">(</span><span class="mord text"><span class="mord">content</span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord text"><span class="mord">key</span></span><span class="mclose">)</span></span></span></span></eq></li>
+<li>There is no function: <eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>content</mtext><mo>=</mo><mtext>unhash</mtext><mo stretchy="false">(</mo><mtext>code</mtext><mo separator="true">,</mo><mtext>key</mtext><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\text{content} = \text{unhash}(\text{code}, \text{key})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord text"><span class="mord">content</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">unhash</span></span><span class="mopen">(</span><span class="mord text"><span class="mord">code</span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord text"><span class="mord">key</span></span><span class="mclose">)</span></span></span></span></eq></li>
+</ul>
+</li>
+<li>
+<p>These both work by finding large primes or doing crazy math. To make a secure system, they can add a decent bit of compute.</p>
+<ul>
+<li><strong>2.2.2.1 Fast Hashing</strong>:
+<ul>
+<li>This is type of hashing is <em>not secure</em>, but allows for generating several thousand hashes per second. The high speed of this allows for brute force attacks.</li>
+<li>It is used to verify whether if a file is corrupted or modified.</li>
+<li>Example: SHA-256, SHA-512.</li>
+</ul>
+</li>
+<li><strong>2.2.2.2 Slow Hashing</strong>:
+<ul>
+<li>This type of hashing is very secure, because it is very slow, taking a 100s of milliseconds to few seconds which doesn't allow for brute force attacks.</li>
+<li>It is used for generating secure, unguessable encryption keys. It uses many iterations, which is just repeated hashes.</li>
+<li>Iterations:
+<ul>
+<li>100k: Fast, lower security.</li>
+<li>300k: Moderate speed. Strong security.</li>
+<li>600k: Moderate speed, very strong security. Industry Standard.</li>
+<li>1M+: Slow speed, <em>extreme</em> security.</li>
+</ul>
+</li>
+<li>Examples: KDF2 (good), Argon2(best).</li>
+<li><strong>Argon2</strong>: Allows for setting memory to generate one key. 64MB per key is preferred. For an attacker to guess <eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>16</mn></msup></mrow><annotation encoding="application/x-tex">2^{16}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">16</span></span></span></span></span></span></span></span></span></span></span></span></eq> or 65536 keys only, it will take more than <em>4TB of memory</em>.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h3>2.3 Implementation</h3>
+<ul>
+<li>To implement cryptography into a system. You gotta fit this into your mind <strong>the server NEVER knows, what content is put in by the user. It doesn't have any sensitive raw data, no decryption keys, no encryption keys, no plaintext.</strong></li>
+</ul>
+<h4>2.3.1 Basic System with Encryption</h4>
+<ul>
+<li>
+<p><strong>2.3.1.1 Client Side Validation</strong></p>
+<ul>
+<li>
+<p><strong>Solution 1</strong>: The user will enter a password.</p>
+</li>
+<li>
+<p><strong>Problem 1</strong>: The password isn't cryptographically secure, so any attacker can just guess random common passwords like 123456, admin, password.</p>
+</li>
+<li>
+<p><strong>Solution 2</strong>: You use a secure hash like KDF2 and Argon2, to hash the password. Now, most people name this hashed password a <strong>master key</strong>. This master key encrypts other smaller keys, that's why it is also called <strong>Key Encrypting Key (KEK)</strong>.<br>
+Now, we can use a constant value such as "auth" or "password" or any other string to compute a hash at registration of the user, and then compare it (get original hash by fetching from server) to verify with the user entered password at login. Now this hashed hardcoded string is known as an <strong>authentication key (authKey)</strong>.
+Example: <eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>masterKey</mtext><mo>=</mo><mtext>Argon2</mtext><mo stretchy="false">(</mo><mtext>ConstantValue</mtext><mo separator="true">,</mo><mtext>password</mtext><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\text{masterKey} = \text{Argon2}(\text{ConstantValue}, \text{password})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">masterKey</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">Argon2</span></span><span class="mopen">(</span><span class="mord text"><span class="mord">ConstantValue</span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord text"><span class="mord">password</span></span><span class="mclose">)</span></span></span></span></eq></p>
+</li>
+<li>
+<p><strong>Problem 2</strong>: Attackers are very dedicated dudes, and they will find patterns if you keep the same password. You can't force the users to change the password frequently since it will ruin user experience (UX).</p>
+</li>
+<li>
+<p><strong>Solution 3</strong>: To add some diversity, we add another random string known as a <strong>salt</strong> (I don't know why it's called that), which is usually 96 bits (more than enough).Then to make it very very hard to access, they add <strong>iterations</strong>, to repeat the hashing function so it's nearly impossible to find patterns with.<br>
+Functions like KDF2 and Argon2 are designed as (ignore this if you don't know maths):
+</p><section><eqn><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>hash</mtext><mo stretchy="false">(</mo><mtext>salt</mtext><mo separator="true">,</mo><mtext>password</mtext><mo separator="true">,</mo><mtext>content</mtext><mo separator="true">,</mo><mtext>iterations</mtext><mo stretchy="false">)</mo><mo>=</mo><mtext>hash</mtext><mo fence="false" stretchy="true" minsize="1.8em" maxsize="1.8em">(</mo><mtext>salt</mtext><mo separator="true">,</mo><mtext>&nbsp;hash</mtext><mo stretchy="false">(</mo><mtext>salt</mtext><mo separator="true">,</mo><mtext>password</mtext><mo separator="true">,</mo><mtext>iterations</mtext><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mo separator="true">,</mo><mtext>&nbsp;</mtext><mn>1</mn><mo fence="false" stretchy="true" minsize="1.8em" maxsize="1.8em">)</mo></mrow><annotation encoding="application/x-tex">\text{hash}(\text{salt}, \text{password}, \text{content}, \text{iterations}) = \text{hash}\Big(\text{salt}, \ \text{hash}(\text{salt}, \text{password}, \text{iterations}-1), \ 1 \Big)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">hash</span></span><span class="mopen">(</span><span class="mord text"><span class="mord">salt</span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord text"><span class="mord">password</span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord text"><span class="mord">content</span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord text"><span class="mord">iterations</span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.8em;vertical-align:-0.65em;"></span><span class="mord text"><span class="mord">hash</span></span><span class="mord"><span class="delimsizing size2">(</span></span><span class="mord text"><span class="mord">salt</span></span><span class="mpunct">,</span><span class="mspace">&nbsp;</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord text"><span class="mord">hash</span></span><span class="mopen">(</span><span class="mord text"><span class="mord">salt</span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord text"><span class="mord">password</span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord text"><span class="mord">iterations</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.8em;vertical-align:-0.65em;"></span><span class="mord">1</span><span class="mclose">)</span><span class="mpunct">,</span><span class="mspace">&nbsp;</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">1</span><span class="mord"><span class="delimsizing size2">)</span></span></span></span></span></span></eqn></section><p></p>
+</li>
+<li>
+<p><strong>Problem 3</strong>: Same salt should <strong>never</strong> be used with the same key, or it can cause severe security issues. Make sure to change salt and compute new authKey from client side send it in a single package (Usually JSON)and use atomic write to avoid partial changes. All changes should be applied together. Even if there is a small mistake in this, and the server suddenly goes down, then the data <strong>WILL NEVER BE RETREIVABLE</strong>.</p>
+</li>
+<li>
+<p><strong>Reminders</strong>:</p>
+<ul>
+<li>In such systems, where ther server doesn't know anything, authentication is just for user satisfaction and experience. Even if you don't do anything in auth, and allow anyone to login with any username and password, they will see all the notes of the user, but it all will be a garbled mess.</li>
+<li>Also, the salt, key, and other sensitive stuff should be in arrays of bytes, rather than immutable forms such as String. In memory safe languages with Garbage Collectors (GCs), Strings aren't cleared from the pool or heap.</li>
+<li>Salts, Encryption Keys and other cryptographic stuff must be genearted using cryptographically safe Random Number Generators (RNGs) and <strong>NOT with Pseudo Random Number Generators (PRNGs)</strong></li>
+<li>Don't encrypt salts and nonces with anything. They must be in plaintext, on the server.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>2.3.1.2 Content Encryption</strong>:</p>
+<ul>
+<li>
+<p>Your content might be a message with JSON format:</p>
+</li>
+<li>
+<pre><code class="language-json">{
+  "content":"Hello World",
+  "userid":"1234567",
+  "timestamp":"12:00AM_1/1/1991",
+  "isUrgent":"true",
+  "messageID":"124567"
+}
+
+</code></pre>
+</li>
+<li>
+<p>Whatever it may be, <strong>don't encrypt the identifiers</strong>, since they don't carry sensitive information, and parsing them will be a hard job for the server side, and it may cause unfindable bugs.</p>
+</li>
+<li>
+<p>When using encryption keys for variables or content: After encrypting the content with the variableKey, then encrypt the variableKey using the masterKey (KEK).</p>
+</li>
+<li>
+<p>As we had the problem of pattern-finding with hashing, it is with encryption too. <strong>Nonce</strong> (Naming scheme doesn't make sense) is used to add diversity in encrypting and decrypting. It's basically salt but for encrypting. <strong>Don't</strong> repeat same nonce with same key. It's a severe flaw, <em>after decrypting the ciphertext, generate a new nonce everytime.</em></p>
+</li>
+<li>
+<pre><code class="language-python">password = userInput()
+masterSalt = generateSalt()
+iterations = 1000000
+masterKey = hash(password, salt, iterations)
+# Master Key stuff has been done.
+# Let's skip authentication.
+# The content has been encrypted.
+
+content = "Hello World"
+nonce = generateNonce()
+salt = generateSalt()
+key = generateKey()
+ciphertext = encrypt(content, nonce, key)
+
+# Encrypt Key using MasterKey
+safeKey = encrypt(content, masternonce, key)
+# Now somehow remove key from memory
+key = 0
+
+</code></pre>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>2.3.1.3 Payload Delivery</strong></p>
+<ul>
+<li>The plaintext data will <strong>ONLY</strong> stay on the client. Only Encrypted data will do to the server through an API.</li>
+<li>Encrypt each variable safely, with it's indivisual key and salt for additional safety, this can be done via classes. If anything gets compromised, it will be limited to one variable or file.</li>
+<li>
+<pre><code class="language-java">class EncryptedVariable{
+  private final byte[] salt;
+  private final byte[] nonce; // final keyword makes it immutable
+  private final byte[] encryptedKey;
+  private final byte[] content; // Arrays of bytes of encrypted content
+
+  EncryptedVariable(byte[] salt, byte[] key, String content){
+    this.content = convertToByte(content);
+    this.salt = salt;
+    this.encryptedKey = key;
+  }
+  byte[] getNonce(){
+    return nonce;
+  }
+  byte[] getSalt(){
+    return salt; //To access salt from outside
+  }
+  byte[] getKey(){
+    return encryptedKey;
+  }
+  byte[] getContent(){
+    return content;
+  }
+}
+</code></pre>
+</li>
+<li>This class can be converted into JSON format in this way:</li>
+<li>
+<pre><code class="language-json">{
+  "content": {
+    "salt":["121", "26"],
+    "content":"eyhjdrtygh",
+    "encryptedKey":"dtryujhnbvcfty",
+    "nonce":["123", "46"]
+  },
+  "isUrgent": {
+    "salt":["120", "96"]
+    "content":"eyhjdrtygh",
+    "encryptedKey":"dtryujhnbvcfty"
+    "nonce":["12", "41"]
+  },
+  "userid":"plaintext"
+}
+</code></pre>
+</li>
+<li>This encrypted data, can be sent to the server's API endpoint and stored in the database safely. Even if the database is leaked, the attackers will not be able to recover anything meaningful.</li>
+</ul>
+</li>
+<li>
+<p><strong>2.3.1.4 Backend and Database Handling</strong></p>
+</li>
+<li>
+<p>After the payload reaches the server side, it can stored in a database, to be accessed in ways such as <em>sorting data per user ID or groupID</em>. You can open an API endpoint and allow for clients to fetch data by sending a request in JSON format like:</p>
+</li>
+<li>
+<pre><code class="language-json">{
+  "userID":"plaintext",
+  "messageID":"plaintext",
+  "sortCriteria":"",
+  "sortSequence":""
+}
+</code></pre>
+</li>
+<li>
+<p>The server will ensure limits of fetch calls, userID, messageID and return the payload stored in a database to the sessionIDs of the user. The database can be a SQL, Redis, or MongoDB Database.</p>
+</li>
+<li>
+<p><strong>2.3.1.5 Accessing the Content</strong></p>
+<ul>
+<li>Client Side gets the payload. Decrypts the indivisual keys, and then decrypts the rest using the derived keys.</li>
+<li>
+<pre><code class="language-java">Payload payload = receivePayload(userID, messageID, sortCriteria, sortSequence);
+// This is payload object. Basically a encrypted container
+decryptPayload(){
+  EncryptedVariable messageKey = decrypt(Payload.getEncryptedKey(), masterKey, nonce);
+  // Decrypt rest with messsage key...
+
+  // This is message object. It stores all information message in a decrypted format
+  Message message = new Message(content, userID, messageID);
+}
+
+</code></pre>
+</li>
+</ul>
+</li>
+</ul>
+<h4>2.3.2 Add-ons to the System</h4>
+<ul>
+<li><strong>2.3.2.1 Authentication</strong>
+<ul>
+<li>In authentication, authKey can be encrypted to reduce unwanted compute.</li>
+<li>authKey can be changed, though not reccomended since it adds no security benefit, and risks the user from being locked out of accounts.</li>
+</ul>
+</li>
+<li><strong>2.3.2.2 Encryption</strong>:
+<ul>
+<li>You can add asymmetric encryption, especially in P2P chatting apps.</li>
+<li>You can try AES-CBC without verification, but I won't reccomend it for beginners. You can try 128 bit salts, nonces, and even 512 bit masterkeys, with 10 million iterations.</li>
+</ul>
+</li>
+<li><strong>2.3.2.3 Payload Delivery</strong>:
+<ul>
+<li>You can encrypt the entire JSON payload on top of everything. Extra Security. Do you need it? No, because of HTTPS having TLS. Can you try on HTTP? Yes.</li>
+</ul>
+</li>
+</ul>
+</div>
+
+    <!-- Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/markdown-it@13.0.1/dist/markdown-it.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/markdown-it-texmath/texmath.min.js"></script>
+
+    <script>
+        const content = document.getElementById('content');
+        const hint = document.getElementById('drop-hint');
+
+        // Setup Markdown-it + KaTeX
+        const md = window.markdownit({ html: true }).use(texmath, {
+            engine: katex,
+            delimiters: 'dollars'
+        });
+
+        // Drag and Drop Logic
+        window.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            document.body.classList.add('dragover');
+        });
+
+        window.addEventListener('dragleave', () => {
+            document.body.classList.remove('dragover');
+        });
+
+        window.addEventListener('drop', (e) => {
+            e.preventDefault();
+            document.body.classList.remove('dragover');
+
+            const file = e.dataTransfer.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    const markdown = event.target.result;
+                    content.innerHTML = md.render(markdown);
+                    content.style.display = 'block';
+                    hint.style.display = 'none';
+                    document.title = "View: " + file.name;
+                };
+                reader.readAsText(file);
+            }
+        });
+    </script>
+
+
+</body></html>
